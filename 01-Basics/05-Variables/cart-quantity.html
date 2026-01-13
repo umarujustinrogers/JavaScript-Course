@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Variable text</title>
+
+    <style>
+      #all{
+        margin-left: 30%;
+        margin-top: 25%;
+        border: 1px solid gray;
+        height: 120px;
+        width: 500px;
+        padding: 20px;
+        text-align: center;
+        font-size: 1.5rem;
+        background-color: whitesmoke;
+      }
+      body {        
+        background-color: rgba(176, 209, 176, 0.322);
+        
+      }
+      #all:hover {
+        transform: translatey(-2px);
+        box-shadow: 2px 2px 8px #2e3a3a25, -2px -2px 8px #2e3a3a25;
+        cursor: pointer;
+      }
+      btn:hover {
+        transform: translatey(-2px);
+        box-shadow: 2px 2px 3px #2e3a3a57, -2px -2px 3px #2e3a3a57;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="all">
+      <p>Cart Quantity</p>
+      <div class="btn-head">
+        <button class="btn" onclick="console.log(`Cart quantity: ${show}`)">
+          Show Quantity
+        </button>
+
+        <button
+          class="btn"
+          onclick=" show++; console.log(`Cart quantity: ${show}`)"
+        >
+          Add to Cart
+        </button>
+
+        <button
+          class="btn"
+          onclick="show += 2; console.log(`Cart quantity: ${show}`)"
+        >
+          +2
+        </button>
+
+        <button
+          class="btn"
+          onclick="show += 3;console.log(`Cart quantity: ${show}`)"
+        >
+          +3
+        </button>
+
+        <button
+          class="btn"
+          onclick="show += 4;console.log(`Cart quantity: ${show}`)"
+        >
+          +4
+        </button>
+
+        <button
+          class="btn"
+          onclick="show += 5;console.log(`Cart quantity: ${show}`)"
+        >
+          +5
+        </button>
+
+        <button
+          class="btn"
+          onclick="show -= 1;console.log(`Cart quantity: ${show}`)"
+        >
+          Remove from cart
+        </button>
+
+        <button
+          class="btn"
+          onclick="show -= 2;console.log(`Cart quantity: ${show}`)"
+        >
+          -2
+        </button>
+
+        <button
+          class="btn"
+          onclick="show -= 3;console.log(`Cart quantity: ${show}`)"
+        >
+          -3
+        </button>
+
+        <button class="btn" onclick="show=0; console.log(`${reset}`)">
+          Reset Cart
+        </button>
+      </div>
+    </div>
+
+    <script>
+      let show = 0;
+      let reset = "Cart was reset.";
+    </script>
+  </body>
+</html>

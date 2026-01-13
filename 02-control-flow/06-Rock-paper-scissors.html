@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="initial-scale=1.0"/>
+    <title>Rock paper Scissors</title>
+  </head>
+  <body>
+    <p>Rock Paper Scissors</p>
+    <button class="btn" 
+    onclick="
+    //Using the Math class to get the computers random pick
+    move = Math.random();
+
+    //Checking computer moves. Dividing the 1  by 3 to get the various chose (1/3 rock, 2/3 paper, 1 scissors) 
+    if(move <= 1/3){
+      move = 'rock';
+    } else if (move > 1/3 && move < 2/3){
+      move = 'paper';
+    } else {
+      move = 'scissors';
+    }
+    
+    //Comparing the computer moves to get the total result
+    let compare = '';
+
+    if (move === 'rock'){
+      compare = 'Tie';
+    } else if(move === 'paper'){
+      compare = 'You lose';
+    } else if (move === 'scissors'){
+      compare = 'You win';
+    }
+
+    //Trying to implement a score broad
+    
+
+    if (compare === 'Tie'){
+      myScore += 0;
+      computerScore += 0;
+    } else if (compare === 'You lose'){
+      myScore += 0;
+      computerScore += 1;
+    } else if( compare === 'You win'){
+      myScore += 1;
+      computerScore += 0;
+    }
+
+    alert(`You picked rock. Computer picked ${move}. \n ${compare} \n You: ${myScore}    Computer: ${computerScore}` );
+
+    
+    ">Rock</button>
+
+    <button class="btn" 
+    onclick="
+    let paper = Math.round();
+    
+    if (move <= 1/3){
+      console.log('rock');
+    }else if(move > 1/3 && move <= 2/3){
+      console.log('paper');
+    } else if(move > 2/3 && move <= 1){
+      console.log('scissors');
+    }
+    ">Paper</button>
+
+    <button class="btn">Scissors</button>
+
+    <p>
+      <button class="reset" onclick="
+      myScore = 0;
+      computerScore = 0;
+
+      alert('Game have been rest ');
+      ">Reset Scores</button>
+    </p>
+  </body>
+  <script>
+    let move = 0;
+    let myScore = 0;
+    let computerScore = 0;
+  </script>
+</html>

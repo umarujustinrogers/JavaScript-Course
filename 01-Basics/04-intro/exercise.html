@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      button {
+        cursor: pointer;
+      }
+      #cart {
+        background-color: rgba(255, 255, 0, 0.466);
+      }
+      #Buy {
+        background-color: rgba(255, 166, 0, 0.842);
+      }
+      #cart_4i4j {
+        background-color: rgba(255, 255, 0, 0.466);
+      }
+      #Buy_4i4j {
+        background-color: rgba(255, 166, 0, 0.842);
+      }
+      #box {
+        border: 1px solid rgb(155, 153, 153);
+        border-radius: 8px;
+        background-color: rgba(155, 153, 153, 0.082);
+        margin: 20px;
+        padding: 10;
+        box-shadow: 1px 1px 3px rgba(41, 40, 40, 0.7);
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+      }
+      #box_btn {
+        height: 20px;
+        min-width: 100px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>exercise 4a-</title>
+  </head>
+  <body>
+    <!--4a-->
+    <button>Click</button>
+    <br />
+    <br />
+    <!--4b-->
+    <button>Justin</button>
+    <button>Rice</button>
+    <br />
+    <!--4c-->
+    <p>Hello, world!</p>
+    <!--4d-->
+    <p>Today I went to collect 20 liters of diesel</p>
+    <br />
+    <!--4e html-->
+    <button id="cart">Add to cart</button>
+    <button id="Buy">Buy now</button>
+
+    <div id="box">
+      <p>Adult Plain Cotton T-shirt</p>
+      <p>Price: $7.99</p>
+      <div id="box_btn">
+        <button id="cart_4i4j" onclick="alert('Added');" style="height: 30wpx">
+          Add to cart
+        </button>
+        <button id="Buy_4i4j" onclick="alert('Buy now');">Buy now</button>
+      </div>
+    </div>
+
+    <script>
+      console.log("Welcome!");
+    </script>
+  </body>
+</html>
