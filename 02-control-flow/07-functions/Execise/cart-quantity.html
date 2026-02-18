@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Variable text</title>
+
+    <style>
+      #all {
+        margin: 25px auto;
+
+        border: 1px solid gray;
+        min-height: 120px;
+        width: 500px;
+        padding: 20px;
+        text-align: center;
+        font-size: 1.5rem;
+        background-color: whitesmoke;
+      }
+      body {
+        background-color: rgba(176, 209, 176, 0.322);
+        display: flex;
+        flex-wrap: wrap;
+      }
+      #all:hover {
+        transform: translatey(-2px);
+        box-shadow: 2px 2px 8px #2e3a3a25, -2px -2px 8px #2e3a3a25;
+        cursor: pointer;
+      }
+      btn:hover {
+        transform: translatey(-2px);
+        box-shadow: 2px 2px 3px #2e3a3a57, -2px -2px 3px #2e3a3a57;
+        cursor: pointer;
+      }
+      .nowrap {
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="all">
+      <p><span class="nowrap">Cart Quantity</span></p>
+      <div class="btn-head">
+        <button
+          class="btn"
+          onclick="
+          showQuantity();"
+        >
+          Show Quantity
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater++;
+          updateCartQuantity();
+          "
+        >
+          Add to Cart
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater += 2;
+          updateCartQuantity();
+          "
+        >
+          +2
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater += 3;
+          updateCartQuantity();
+          "
+        >
+          +3
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater += 4;
+          updateCartQuantity
+          "
+        >
+          +4
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater += 5;
+          updateCartQuantity();
+          
+          "
+        >
+          +5
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater = -1;
+          updateCartQuantity();
+          if (show < 0){
+            show = 0;
+            alert(`Not enough items in the cart.`);
+          } else {
+            console.log(`Cart quantity: ${show}`);        
+          }
+          "
+        >
+          Remove from cart
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater = -2;
+          updateCartQuantity();
+          "
+        >
+          -2
+        </button>
+
+        <button
+          class="btn"
+          onclick="updater = -3;
+          updateCartQuantity();
+          
+          "
+        >
+          -3
+        </button>
+
+        <button class="btn" onclick="show=0; console.log(`${reset}`)">
+          Reset Cart
+        </button>
+      </div>
+    </div>
+
+    <script>
+      let updater = 0;
+      let show = 0;
+      let reset = "Cart was reset.";
+
+      function updateCartQuantity() {
+        show = updater;
+        showQuantity();
+      }
+
+      function showQuantity() {   
+        switch (show) {
+          case show > 10:
+            alert(
+              `The cart is full. You selected ${show}. \n Cart's count can't exceed 10.`
+            );
+            show = 10;
+            break;
+          case show < 0:
+            alert(`Not enough items in the cart.`);
+            show = 0;
+            break;
+          default:
+            console.log(`Cart quantity: ${show}`);
+            break;
+        }
+      }
+    </script>
+  </body>
+</html>

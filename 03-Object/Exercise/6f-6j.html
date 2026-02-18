@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin-flip Game</title>
+  </head>
+  <body>
+    <button onclick="
+      playGame('Heads')
+    ">Heads</button>
+
+    <button onclick="
+    playGame('Tails')
+    ">Tails</button>
+  </body>
+  <script>
+    let randomNumber;
+    let result;
+    let computerClick;
+
+    function playGame(gues){
+      randomNumber = Math.random();
+
+      if (gues === 'heads'){
+        computerClick = randomNumber < 0.5 ? 'heads' : 'tails';
+        if (computerClick === 'heads') {
+          console.log(`You picked ${gues}, Computer picked ${computerClick}.
+          you tie`)
+        } else if (computerClick === 'tails') {
+           console.log(`You picked ${gues}, Computer picked ${computerClick}.
+          you win`)
+        }
+      } else {
+        computerClick = randomNumber <= 0.5 ? 'heads' : 'tails';
+        console.log(`You picked ${gues}, Computer picked ${computerClick}`);
+
+        result = computerClick === 'tails' ? 'You Tie' : 'You win' ;
+        console.log(result);
+      }      
+    }
+
+  </script>
+</html>

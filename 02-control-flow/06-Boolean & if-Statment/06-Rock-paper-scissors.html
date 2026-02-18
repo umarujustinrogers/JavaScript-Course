@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="vieport" content="width=device-width">
+    <title>Rock paper scissors</title>
+  </head>
+  <body>
+    <p>Rock Paper scissors</p>
+
+    <button onclick="
+    // Using the Math class to get the computer's random pick
+    randomNumber = Math.random();
+
+    // A variable that stores the random number genrated into sensible outcome
+    computerMove ='';
+
+    //Checking computer moves. Dividing the 1  by 3 to get the various chose (1/3 rock, 2/3 paper, 1 scissors) 
+    if (randomNumber >=0 && randomNumber <1/3) {
+      computerMove = 'rock';
+    } else if ( randomNumber >= 1/3 && randomNumber < 2/3) {
+      computerMove = 'paper';
+    } else if ( randomNumber >= 2/3 && randomNumber <= 1) {
+      computerMove = 'scissors';
+    }
+
+    //A varible that stores the result
+    result = '';
+
+    //Comparing the computer moves to get the total result
+    if (computerMove === 'rock') {
+      result = 'Tie';
+    } else if ( computerMove === 'paper') {
+      result = 'You loose';
+    } else{
+      result = 'You win';
+    }
+
+    //Putting codition on he display popup  
+    if (computerMove === 'rock') {
+      alert(`You picked rock. computer picked ${computerMove} \n  << Change Moves >> \n ${result}!!!`);
+    } else if ( computerMove === 'paper') {
+      alert(`You picked rock. computer picked ${computerMove} \n  << Ooops.. New Stratigy >>\n ${result}!!!`);
+    } else{
+      alert(`You picked rock. computer picked ${computerMove} \n << Wow.. Impressive >>\n ${result}!!!`);
+    }    
+    ">Rock</button>
+
+    <button onclick="
+    // Using the Math class to get the computer's random pick
+    randomNumber = Math.random();
+
+    // A variable that stores the random number genrated into sensible outcome
+    computerMove ='';
+
+    //Checking computer moves. Dividing the 1  by 3 to get the various chose (1/3 rock, 2/3 paper, 1 scissors) 
+    if (randomNumber >=0 && randomNumber <1/3) {
+      computerMove = 'rock';
+    } else if ( randomNumber >= 1/3 && randomNumber < 2/3) {
+      computerMove = 'paper';
+    } else if ( randomNumber >= 2/3 && randomNumber <= 1) {
+      computerMove = 'scissors';
+    }
+
+    //A varible that stores the result
+    result = '';
+
+    //Comparing the computer moves to get the total result
+    if (computerMove === 'rock') {
+      result = 'You win';
+    } else if ( computerMove === 'paper') {
+      result = ' Tie';
+    } else{
+      result = 'You loose';
+    }
+
+    //Putting codition on he display popup  
+    if (computerMove === 'rock') {
+      alert(`You picked paper. computer picked ${computerMove} \n << Wow.. Impressive >>\n   ${result}!!!`);      
+    } else if ( computerMove === 'paper') {
+      alert(`You picked paper. computer picked ${computerMove} \n  << Change Moves >> \n ${result}!!!`);
+    } else{
+      alert(`You picked paper. computer picked ${computerMove} \n  << Ooops.. New Stratigy >>\n ${result}!!!`);      
+    }    
+    ">Paper</button>
+
+    <button onclick="
+    // Using the Math class to get the computer's random pick
+    randomNumber = Math.random();
+
+    // A variable that stores the random number genrated into sensible outcome
+    computerMove ='';
+
+    //Checking computer moves. Dividing the 1  by 3 to get the various chose (1/3 rock, 2/3 paper, 1 scissors) 
+    if (randomNumber >=0 && randomNumber <1/3) {
+      computerMove = 'rock';
+    } else if ( randomNumber >= 1/3 && randomNumber < 2/3) {
+      computerMove = 'paper';
+    } else if ( randomNumber >= 2/3 && randomNumber <= 1) {
+      computerMove = 'scissors';
+    }
+
+    //A varible that stores the result
+    result = '';
+
+    //Comparing the computer moves to get the total result
+    if (computerMove === 'rock') {
+      result = 'You loose';
+    } else if ( computerMove === 'paper') {
+      result = 'You win';
+    } else{
+      result = 'Tie';
+    }
+
+    //Putting codition on he display popup  
+    if (computerMove === 'rock') {      
+      alert(`You picked scissors. computer picked ${computerMove} \n  << Ooops.. New Stratigy >>\n ${result}!!!`);
+    } else if ( computerMove === 'paper') {      
+      alert(`You picked scissors. computer picked ${computerMove} \n << Wow.. Impressive >> \n  ${result}!!!`);      
+    } else{
+      alert(`You picked scissors. computer picked ${computerMove} \n  << Change Moves >> \n ${result}!!! \n ${Scores()}`); 
+    }
+    ">Scissors</button>
+  </body>
+  <script>
+    let myScore; 
+    let ComputerScore;
+    
+
+    //Score board
+
+    // Working on my score condition
+    function Scores(result){
+      if (result === 'You win') {
+        myScore++;
+        computerMove = 0;
+      } else if (result === 'You loose') {
+        ComputerScore++;
+      } else {
+        ComputerScore = 0;
+        myScore = 0;
+      }
+      
+    }
+  </script>
+</html>
